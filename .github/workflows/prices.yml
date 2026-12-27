@@ -5,6 +5,9 @@ on:
     - cron: "10 12 * * *"   # 5:40 pm in India
     - cron: "40 15 * * *"   # 9:10 pm in India, in case the page was late
   workflow_dispatch:         # adds a "Run workflow" button
+  push:                      # also run when the reader itself is changed
+    branches: [main]
+    paths: [prices.py, .github/workflows/prices.yml]
 
 permissions:
   contents: write
