@@ -1,15 +1,15 @@
-All India Average Wholesale Price (Rs per quintal) As on 31/12/2026
+All India Average Wholesale Price (Rs per quintal) As on 01/01/2027
 Source: https://fcainfoweb.nic.in/
-Rice	4370.74
-Wheat	2956.41
-Atta (Wheat)	3397.49
-Gram Dal	8921.83
-Tur/Arhar Dal	12825.36
-Urad Dal	11865.94
-Moong Dal	10650.85
-Masoor Dal	8233.77
-Mustard Oil (Packed)	21301.0
-Soya Oil (Packed)	15915.77
-Palm Oil (Packed)	14024.73
-Sunflower Oil (Packed)	18175.43
-Sugar	5632.65
+Rice	4358.39
+Wheat	2964.91
+Atta (Wheat)	3402.54
+Gram Dal	8894.98
+Tur/Arhar Dal	12814.91
+Urad Dal	11828.79
+Moong Dal	10571.09
+Masoor Dal	8115.85
+Mustard Oil (Packed)	21316.84
+Soya Oil (Packed)	15900.41
+Palm Oil (Packed)	14010.67
+Sunflower Oil (Packed)	18180.83
+Sugar	5616.91
